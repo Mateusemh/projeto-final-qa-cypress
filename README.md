@@ -4,7 +4,6 @@ Projeto de automação de testes E2E desenvolvido com **Cypress** e **Mocha** pa
 
 - **Sistema alvo:** [Sauce Demo](https://www.saucedemo.com/)
 - **Ambiente:** https://www.saucedemo.com/
-- **Arquivo principal dos testes:** `cypress/e2e/projetoFinal/saucedemo-carrinho-checkout.cy.js`
 - **Framework:** Cypress
 
 ## Objetivo
@@ -91,7 +90,7 @@ Na janela do Cypress:
 
 1. Selecione **E2E Testing**.
 2. Selecione um navegador disponível.
-3. Clique no arquivo `saucedemo-carrinho-checkout.cy.js`.
+3. Clique nos arquivos de teste.
 
 ### Execução em modo headless
 
